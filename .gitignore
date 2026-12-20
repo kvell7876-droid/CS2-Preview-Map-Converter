@@ -1,0 +1,9 @@
+*.vpk
+*.exe
+*.ico
+*.tmp
+*.log
+*.pdb
+.vs/
+obj/
+bin/
