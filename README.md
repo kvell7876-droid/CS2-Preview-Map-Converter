@@ -18,7 +18,7 @@ The converter opens source files read-only, writes a temporary file, verifies th
 
 ## Compatibility
 
-The conversion method has been tested with Office, Train, Outback Day, CS:GO Office Night and Genshin PropHunt. It supports the VPK v2 layouts and world manifests found in those maps. Workshop archives can include custom materials, models, sounds, scripts and nested skyboxes. Only use maps you trust.
+The conversion method has been tested with Office, Train. It supports the VPK v2 layouts and world manifests found in those maps. Workshop archives can include custom materials, models, sounds, scripts and nested skyboxes. Only use maps you trust.
 
 Some maps require external assets. The app does not download missing dependencies. Unrecognized manifest layouts, inline preload data and single output data sections of 4 GiB or larger are unsupported. Always verify the result in CS2. Game updates can change resource formats.
 
